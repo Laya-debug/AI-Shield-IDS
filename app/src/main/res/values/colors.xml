@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background & Base Dark Palette -->
+    <color name="bg_cyber_dark">#0B132B</color>
+    <color name="bg_cyber_deeper">#070A14</color>
+    <color name="surface_cyber_card">#11192E</color>
+    <color name="surface_cyber_card_elevated">#17233D</color>
+    <color name="stroke_cyber">#263859</color>
+    <color name="stroke_cyber_glow">#00E5FF</color>
+
+    <!-- Accent Cyan Colors -->
+    <color name="cyan_accent">#00E5FF</color>
+    <color name="cyan_bright">#00F2FE</color>
+    <color name="cyan_dark">#00838F</color>
+    <color name="cyan_glow_20">#3300E5FF</color>
+
+    <!-- Status & Threat Color Palette -->
+    <color name="status_safe">#00E676</color>
+    <color name="status_safe_bg">#1A00E676</color>
+
+    <color name="threat_low">#00C853</color>
+    <color name="threat_low_bg">#1A00C853</color>
+
+    <color name="threat_medium">#FFC107</color>
+    <color name="threat_medium_bg">#1AFFC107</color>
+
+    <color name="threat_high">#FF9800</color>
+    <color name="threat_high_bg">#1AFF9800</color>
+
+    <color name="threat_critical">#FF1744</color>
+    <color name="threat_critical_bg">#26FF1744</color>
+
+    <!-- Typography Colors -->
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_muted">#64748B</color>
+    <color name="text_on_accent">#070A14</color>
+
+    <!-- Navigation & Component Colors -->
+    <color name="nav_active">#00E5FF</color>
+    <color name="nav_inactive">#64748B</color>
+    <color name="nav_bg">#0B132B</color>
+
+    <!-- Standard Material Fallbacks -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

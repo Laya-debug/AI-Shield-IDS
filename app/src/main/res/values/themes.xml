@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AIShieldIDS" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/cyan_accent</item>
+        <item name="colorOnPrimary">@color/text_on_accent</item>
+        <item name="colorPrimaryContainer">@color/surface_cyber_card_elevated</item>
+        <item name="colorOnPrimaryContainer">@color/cyan_bright</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/cyan_bright</item>
+        <item name="colorOnSecondary">@color/text_on_accent</item>
+        
+        <!-- Background and Surface -->
+        <item name="android:colorBackground">@color/bg_cyber_deeper</item>
+        <item name="colorSurface">@color/surface_cyber_card</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/surface_cyber_card_elevated</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+
+        <!-- System bar status -->
+        <item name="android:statusBarColor">@color/bg_cyber_deeper</item>
+        <item name="android:navigationBarColor">@color/bg_cyber_dark</item>
+
+        <item name="materialCardViewStyle">@style/Widget.AIShield.CardView</item>
+    </style>
+
+    <style name="Theme.AIShieldIDS.NoActionBar" parent="Theme.AIShieldIDS">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Custom MD3 Card Style -->
+    <style name="Widget.AIShield.CardView" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/surface_cyber_card</item>
+        <item name="cardCornerRadius">@dimen/card_corner_radius</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="strokeColor">@color/stroke_cyber</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+</resources>

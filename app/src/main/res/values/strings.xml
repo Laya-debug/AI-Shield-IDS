@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">AI Shield IDS</string>
+    <string name="app_tagline">AI-Powered Network Intrusion Detection System</string>
+    <string name="app_subtagline">Real-Time Cyber Threat Monitoring &amp; Analytics</string>
+
+    <!-- Navigation Labels -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_monitoring">Live Traffic</string>
+    <string name="nav_prediction">AI Threat</string>
+    <string name="nav_history">Log History</string>
+    <string name="nav_alerts">Alerts</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Dashboard Strings -->
+    <string name="network_status_active">Network Status: SECURE</string>
+    <string name="network_status_threat">Network Status: THREAT DETECTED</string>
+    <string name="ai_engine_online">Random Forest Engine: ONLINE</string>
+    <string name="health_score">Network Health</string>
+    <string name="packets_processed">Packets Processed</string>
+    <string name="intrusions_detected">Intrusions Detected</string>
+    <string name="critical_threats">Critical Threats</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="scan_network">Scan Network</string>
+    <string name="refresh_data">Refresh</string>
+    <string name="export_report">Export Report</string>
+    <string name="view_alert_center">Alert Center</string>
+    <string name="recent_detections">Recent Detections Summary</string>
+
+    <!-- Auth Strings -->
+    <string name="login_title">Admin Portal Sign In</string>
+    <string name="register_title">Register Cybersecurity Admin</string>
+    <string name="forgot_password_title">Reset Admin Password</string>
+    <string name="email_hint">Administrator Email</string>
+    <string name="password_hint">Security Password</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="mobile_hint">Mobile Phone</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="btn_login">SIGN IN</string>
+    <string name="btn_register">REGISTER ACCOUNT</string>
+    <string name="btn_reset_password">SEND RESET LINK</string>
+    <string name="forgot_password_q">Forgot Password?</string>
+    <string name="need_account">Don\'t have an account? Register</string>
+    <string name="have_account">Already registered? Sign In</string>
+</resources>

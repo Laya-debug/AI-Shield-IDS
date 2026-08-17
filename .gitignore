@@ -1,0 +1,13 @@
+# Android Gradle Build Files
+.gradle/
+build/
+app/build/
+.idea/
+*.iml
+.DS_Store
+
+# Local Config
+local.properties
+captures/
+.externalNativeBuild
+.cxx/
